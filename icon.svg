@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="186.09999999999997 71.59999999999997 588.8000000000001 588.8000000000001" role="img" aria-label="Pickaclip">
+  <title>Pickaclip</title>
+  <defs>
+  <linearGradient id="pc-stem" gradientUnits="userSpaceOnUse" x1="360" y1="300" x2="420" y2="505">
+    <stop offset="0" stop-color="#f00525"/><stop offset="0.55" stop-color="#a80114"/><stop offset="1" stop-color="#5a0208"/>
+  </linearGradient>
+  <linearGradient id="pc-bowl" gradientUnits="userSpaceOnUse" x1="350" y1="200" x2="640" y2="360">
+    <stop offset="0" stop-color="#f20526"/><stop offset="0.35" stop-color="#d9021e"/><stop offset="0.7" stop-color="#7a000d"/><stop offset="1" stop-color="#560106"/>
+  </linearGradient>
+  <linearGradient id="pc-tail" gradientUnits="userSpaceOnUse" x1="486" y1="402" x2="524" y2="492">
+    <stop offset="0" stop-color="#4a0005"/><stop offset="0.45" stop-color="#8a010f"/><stop offset="1" stop-color="#e3031f"/>
+  </linearGradient>
+  <clipPath id="pc-tail-clip"><polygon points="380,486 668,306 700,620 380,620"/></clipPath>
+  </defs><rect x="186.09999999999997" y="71.59999999999997" width="588.8000000000001" height="588.8000000000001" fill="#0a0a0b"/>
+  <path fill="url(#pc-stem)" fill-rule="evenodd" d="M436.4 299.8L436.4 428.5L318.2 503L318.2 418C318.2 321.9 423.8 299.8 436.4 299.8Z"/>
+  <path fill="url(#pc-bowl)" fill-rule="evenodd" d="M325.2 193.8L452 193.8C617.3 193.8 695.3 366.1 602 424.9L419.2 540.2L419.2 505C419.2 441.4 454.1 422.5 484.8 403.1L515.2 384C605.1 327.3 523.6 280.8 480 280.8L420 280.8C417.9 280.8 399.8 275.3 384 258Z"/>
+  <path fill="url(#pc-tail)" fill-rule="evenodd" d="M325.2 193.8L452 193.8C617.3 193.8 695.3 366.1 602 424.9L419.2 540.2L419.2 505C419.2 441.4 454.1 422.5 484.8 403.1L515.2 384C605.1 327.3 523.6 280.8 480 280.8L420 280.8C417.9 280.8 399.8 275.3 384 258Z" clip-path="url(#pc-tail-clip)"/>
+</svg>
